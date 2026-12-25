@@ -12,9 +12,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="GitHub Profile Banner"/>
 </picture>
 
-# Hey there, I'm [YOUR_NAME] 👋
+# Hey there, I'm [Sampada Wani] 👋
 
-### [YOUR_ROLE] | [YOUR_SPECIALIZATION] | Tech Enthusiast
+### [MCA Student] | [Full Stack Developer] | Tech Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%F0%9F%92%BB;Building+Creative+Digital+Experiences;Learning+%7C+Building+%7C+Innovating;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
 
@@ -45,9 +45,9 @@
 
 ### Hello, World! 👩‍💻
 
-I'm **[YOUR_NAME]**, a passionate **[YOUR_ROLE]** who loves transforming innovative ideas into meaningful digital experiences.
+I'm **[Sampada Wani]**, a passionate **[Full Stack Developer]** who loves transforming innovative ideas into meaningful digital experiences.
 
-- 🎓 Currently pursuing **[YOUR_DEGREE]** at **[YOUR_COLLEGE]**.
+- 🎓 Currently pursuing **[MCA]** at **[Uka Tarsadia University]**.
 - 💻 Passionate about **[YOUR_INTERESTS]**.
 - 🚀 Building projects using **[YOUR_TECHNOLOGIES]**.
 - 🔐 Exploring **Cybersecurity & Web Development**.
