@@ -1,41 +1,32 @@
-<!-- ========================================================= -->
-<!--                 GITHUB PROFILE README                    -->
-<!--              Replace all placeholders before use          -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-<!-- Responsive Light/Dark Banner -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="GitHub Profile Banner"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Sampada%20Wani&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Sampada%20Wani&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Sampada%20Wani&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Sampada Wani"/>
 </picture>
 
-# Hey there, I'm [Sampada Wani] 👋
+# Hey there, I'm Sampada Wani 👋
 
-### [MCA Student] | [Full Stack Developer] | Tech Enthusiast
+### MCA Student | Full Stack Web Developer | Tech Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Passionate+Developer+%F0%9F%92%BB;Building+Creative+Digital+Experiences;Learning+%7C+Building+%7C+Innovating;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Web+Development+%F0%9F%92%BB;Building+AI-Powered+Applications+%F0%9F%A4%96;Exploring+Cybersecurity+%F0%9F%94%90;Turning+Ideas+Into+Digital+Solutions+%E2%9C%A8" alt="Typing SVG"/>
 
 <br/>
 
-<!-- Profile Badges -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="Followers"/>
-  </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1A1B27" alt="Stars"/>
-  </a>
-</p>
+<a href="https://github.com/Sampadawani">
+<img src="https://komarev.com/ghpvc/?username=Sampadawani&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+</a>
+<a href="https://github.com/Sampadawani?tab=followers">
+<img src="https://img.shields.io/github/followers/Sampadawani?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="Followers"/>
+</a>
+<a href="https://github.com/Sampadawani?tab=repositories">
+<img src="https://img.shields.io/github/stars/Sampadawani?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1A1B27" alt="Stars"/>
+</a>
 
 </div>
 
 ---
-
-<!-- ================= ABOUT ME ================= -->
 
 <h2 align="center">🌸 About Me</h2>
 
@@ -45,25 +36,34 @@
 
 ### Hello, World! 👩‍💻
 
-I'm **[Sampada Wani]**, a passionate **[Full Stack Developer]** who loves transforming innovative ideas into meaningful digital experiences.
+I'm **Sampada Wani**, an MCA student at **Uka Tarsadia University**, passionate about technology, software development, and creating innovative digital solutions.
 
-- 🎓 Currently pursuing **[MCA]** at **[Uka Tarsadia University]**.
-- 💻 Passionate about **[YOUR_INTERESTS]**.
-- 🚀 Building projects using **[YOUR_TECHNOLOGIES]**.
-- 🔐 Exploring **Cybersecurity & Web Development**.
-- 🤖 Interested in AI-powered applications and emerging technologies.
-- 🌱 Currently learning **[CURRENTLY_LEARNING]**.
-- 🎯 Goal: Building impactful projects and growing as a developer.
-- 💡 Believe in learning, experimenting, and continuous improvement.
+I enjoy transforming ideas into functional, user-friendly applications and exploring how modern technologies can solve real-world problems.
 
-**My Philosophy:**  
-"Code with creativity, build with purpose, and never stop learning."
+- 🎓 Pursuing Master of Computer Applications (MCA).
+- 💻 Passionate about Full Stack Web Development.
+- 🚀 Interested in MERN Stack Development.
+- 🤖 Exploring Artificial Intelligence and AI-powered applications.
+- 🔐 Completed courses in Cybersecurity.
+- 🎨 Interested in modern UI/UX and responsive web design.
+- 🌐 Building practical and innovative software projects.
+- 🎯 Aspiring to grow as a professional software developer.
+
+**My Philosophy:**
+
+"Think creatively, code passionately, and build solutions that make a difference."
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://YOUR_IMAGE_URL_HERE" width="250" alt="Developer Illustration"/>
+<img src="./assets/profile.webp" width="250" alt="Sampada Wani - Professional Profile Photograph"/>
+
+<br/><br/>
+
+**Sampada Wani**
+
+<sub>MCA Student | Developer</sub>
 
 </td>
 </tr>
@@ -71,91 +71,116 @@ I'm **[Sampada Wani]**, a passionate **[Full Stack Developer]** who loves transf
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+<h2 align="center">💗 Areas of Interest</h2>
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<div align="center">
 
-<p align="center">
-  <b>Languages</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cpp&theme=light" alt="Programming Languages"/>
-</p>
+| 💻 Development | 🤖 Technology | 🔐 Security |
+|:---:|:---:|:---:|
+| Full Stack Development | Artificial Intelligence | Cybersecurity |
+| MERN Stack | AI-Powered Applications | Ethical Hacking |
+| Frontend Development | Emerging Technologies | Web Security |
+| Backend Development | Software Innovation | Digital Safety |
 
-<p align="center">
-  <b>Frontend Development</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,bootstrap,tailwind,vite&theme=light" alt="Frontend Technologies"/>
-</p>
-
-<p align="center">
-  <b>Backend Development & Databases</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=light" alt="Backend and Databases"/>
-</p>
-
-<p align="center">
-  <b>Tools & Platforms</b>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,linux&theme=light" alt="Developer Tools"/>
-</p>
+</div>
 
 ---
 
-<!-- ================= GITHUB STATISTICS ================= -->
+<h2 align="center">🛠️ Tech Stack & Tools</h2>
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=light" alt="Programming Languages"/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,bootstrap,tailwind,vite&theme=light" alt="Frontend Technologies"/>
+
+### Backend Development & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase&theme=light" alt="Backend and Databases"/>
+
+### Development Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,vercel,linux&theme=light" alt="Development Tools"/>
+
+</div>
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<a href="https://github.com/Sampadawani/CareerConnectAI">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampadawani&repo=CareerConnectAI&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="CareerConnectAI"/>
+</a>
+
+<a href="https://github.com/Sampadawani/medicare-plus">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampadawani&repo=medicare-plus&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Medicare Plus"/>
+</a>
+
+<a href="https://github.com/Sampadawani/SpaSalon">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampadawani&repo=SpaSalon&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="Spa Salon"/>
+</a>
+
+<a href="https://github.com/Sampadawani/StudyShare">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Sampadawani&repo=StudyShare&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="StudyShare"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/Sampadawani?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+</a>
+
+</div>
+
+---
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
-<!-- GitHub Stats -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sampadawani&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Statistics"/>
 
-<!-- Top Languages -->
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sampadawani&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
 
 <br/><br/>
 
-<!-- GitHub Streak -->
-<img width="85%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=FFFFFF" alt="GitHub Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=Sampadawani&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FF69B4&sideNums=F8BBD0&dates=FFFFFF" alt="GitHub Streak"/>
 
 </div>
 
 ---
-
-<!-- ================= ACTIVITY GRAPH ================= -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sampadawani&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-pink.svg" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/Sampadawani/Sampadawani/output/github-contribution-grid-snake-pink.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 <!--
-IMPORTANT: Configure the following GitHub Action.
+SNAKE ANIMATION SETUP
 
-1. Create a repository named YOUR_USERNAME.
-2. Go to Settings → Actions → General.
-3. Enable GitHub Actions.
-4. Create the file:
-   .github/workflows/snake.yml
-5. Add the workflow below.
-6. Run the workflow manually or wait for its scheduled execution.
-
+Create this separate file:
 .github/workflows/snake.yml
+
+Paste the following workflow into that file.
 -->
 
 ```yaml
@@ -180,10 +205,67 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-pink.svg?palette=github-light&color_snake=%23FF69B4&color_dots=%23F8BBD0%2C%23EF93C4%2C%23FF69B4%2C%23E75480%2C%23C71585
+            dist/github-contribution-grid-snake-pink.svg?color_snake=%23FF69B4&color_dots=%23F8BBD0%2C%23EF93C4%2C%23FF69B4%2C%23E75480%2C%23C71585
 
       - name: Push Snake Animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
+
+---
+
+<h2 align="center">💌 Let's Connect</h2>
+
+<div align="center">
+
+I'm always happy to connect with fellow developers, exchange ideas, collaborate on exciting projects, and explore professional opportunities.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/sampada-wani-899aa5287/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:samwani374@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/Sampadawani">
+<img src="https://img.shields.io/badge/GitHub-Follow-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+📧 **Email:** samwani374@gmail.com
+
+💼 **LinkedIn:** [Sampada Wani](https://www.linkedin.com/in/sampada-wani-899aa5287/)
+
+</div>
+
+---
+
+<h2 align="center">✨ Developer Mindset</h2>
+
+<div align="center">
+
+### "Great things are built one line of code at a time."
+
+💗 Dream Big | 💻 Code Smart | 🚀 Build Better | 🌸 Stay Curious
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=28&fontColor=FFFFFF&animation=fadeIn&fontAlignY=65" width="100%" alt="Pink Footer"/>
+
+**Made with 💗 by Sampada Wani**
+
+⭐ If you like my work, consider giving my repositories a star!
+
+</div>
