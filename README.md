@@ -149,57 +149,7 @@ I enjoy transforming ideas into functional, user-friendly applications and explo
 </div>
 
 ---
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<div align="center">
-
 <img src="https://raw.githubusercontent.com/Sampadawani/Sampadawani/output/github-contribution-grid-snake-pink.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
-<!--
-SNAKE ANIMATION SETUP
-
-Create this separate file:
-.github/workflows/snake.yml
-
-Paste the following workflow into that file.
--->
-
-```yaml
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-pink.svg?color_snake=%23FF69B4&color_dots=%23F8BBD0%2C%23EF93C4%2C%23FF69B4%2C%23E75480%2C%23C71585
-
-      - name: Push Snake Animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
 ---
 
 <h2 align="center">💌 Let's Connect</h2>
