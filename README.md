@@ -107,27 +107,15 @@ I enjoy transforming ideas into functional, user-friendly applications and explo
 <a href="https://github.com/Sampadawani/CarrerConnectAI">
 <img src="https://img.shields.io/badge/CarrerConnectAI-View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="CarrerConnectAI"/>
 </a>
-
-<br/><br/>
-
-<a href="https://github.com/Sampadawani/medicare-plus">
-<img src="https://img.shields.io/badge/Medicare%20Plus-View%20Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Medicare Plus"/>
-</a>
-
-<br/><br/>
-
+<br/>
 <a href="https://github.com/Sampadawani/SpaSalon">
 <img src="https://img.shields.io/badge/SpaSalon-View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="SpaSalon"/>
 </a>
-
-<br/><br/>
-
+<br/>
 <a href="https://github.com/Sampadawani/StudyShare">
 <img src="https://img.shields.io/badge/StudyShare-View%20Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="StudyShare"/>
 </a>
-
-<br/><br/>
-
+<br/>
 <a href="https://github.com/Sampadawani?tab=repositories">
 <img src="https://img.shields.io/badge/Explore%20All%20Projects-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
 </a>
