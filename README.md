@@ -14,14 +14,37 @@
 
 <br/>
 
-<a href="https://github.com/Sampadawani">
-<img src="https://komarev.com/ghpvc/?username=Sampadawani&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<a href="https://github.com/Sampadawani/CarrerConnectAI">
+<img src="https://img.shields.io/badge/CarrerConnectAI-View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="CarrerConnectAI"/>
 </a>
-<a href="https://github.com/Sampadawani?tab=followers">
-<img src="https://img.shields.io/github/followers/Sampadawani?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="Followers"/>
+
+<br/><br/>
+
+<a href="https://github.com/Sampadawani/medicare-plus">
+<img src="https://img.shields.io/badge/Medicare%20Plus-View%20Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Medicare Plus"/>
 </a>
+
+<br/><br/>
+
+<a href="https://github.com/Sampadawani/SpaSalon">
+<img src="https://img.shields.io/badge/SpaSalon-View%20Project-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="SpaSalon"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/Sampadawani/StudyShare">
+<img src="https://img.shields.io/badge/StudyShare-View%20Project-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="StudyShare"/>
+</a>
+
+<br/><br/>
+
 <a href="https://github.com/Sampadawani?tab=repositories">
-<img src="https://img.shields.io/github/stars/Sampadawani?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1A1B27" alt="Stars"/>
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
 </a>
 
 </div>
